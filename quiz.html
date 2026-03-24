@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Messi Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="career.html">Career</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="quiz.html">Quiz</a>
+</nav>
+
+<h1>⚽ Messi Quiz</h1>
+
+<div class="quiz-container">
+
+    <div class="question">
+        <p>1. How many Ballon d'Or awards has Messi won?</p>
+        <button onclick="checkAnswer(0, 8,this)">8</button>
+        <button onclick="checkAnswer(0, 7,this)">7</button>
+        <button onclick="checkAnswer(0, 6,this)">6</button>
+    </div>
+
+    <div class="question">
+        <p>2. Which club did Messi play most of his career?</p>
+        <button onclick="checkAnswer(1, 'barcelona',this)">Barcelona</button>
+        <button onclick="checkAnswer(1, 'psg',this)">PSG</button>
+        <button onclick="checkAnswer(1, 'miami',this)">Inter Miami</button>
+    </div>
+
+    <div class="question">
+        <p>3. Which year did Messi win the FIFA World Cup?</p>
+        <button onclick="checkAnswer(2, 2022,this)">2022</button>
+        <button onclick="checkAnswer(2, 2018,this)">2018</button>
+        <button onclick="checkAnswer(2, 2014,this)">2014</button>
+    </div>
+
+    <button onclick="showScore()">Show Score</button>
+
+    <p id="score"></p>
+    <button onclick="resetQuiz()">Play Again</button>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
